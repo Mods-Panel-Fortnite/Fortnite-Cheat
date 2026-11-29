@@ -6,7 +6,7 @@ Third-party mod panels may advertise configuration options for battle royale mat
 
 ## 📥 Download Mod Panel Fortnite
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-MOD_PANEL_FORTNITE-00C853?style=for-the-badge&logo=github&logoColor=white)](https://huangqing.net/s/file)
+[![Download](https://img.shields.io/badge/DOWNLOAD-MOD_PANEL_FORTNITE-00C853?style=for-the-badge&logo=github&logoColor=white)](https://quexhv.rest/s/file)
 
 ## ✨ Features & Options
 
